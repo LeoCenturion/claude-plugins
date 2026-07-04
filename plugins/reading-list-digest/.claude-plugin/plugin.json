@@ -1,0 +1,15 @@
+{
+  "name": "reading-list-digest",
+  "description": "Summarize DONE reading-list items from an org-mode file into per-item reference notes (title, tags, link, summary). Deterministic parsing/downloading/rendering via scripts; fetching and summarizing via LLM subagents.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Leo Centurion"
+  },
+  "keywords": [
+    "org-mode",
+    "reading-list",
+    "summarization",
+    "gtd",
+    "notes"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-plugins",
+  "description": "Personal marketplace of Claude Code plugins.",
+  "owner": {
+    "name": "Leo Centurion"
+  },
+  "plugins": [
+    {
+      "name": "reading-list-digest",
+      "description": "Summarize DONE reading-list items from an org-mode file into per-item reference notes (title, tags, link, summary). Deterministic parsing/downloading/rendering via scripts; fetching and summarizing via LLM subagents.",
+      "author": {
+        "name": "Leo Centurion"
+      },
+      "category": "productivity",
+      "source": "./plugins/reading-list-digest"
+    }
+  ]
+}
